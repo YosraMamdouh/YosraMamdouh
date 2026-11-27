@@ -70,7 +70,7 @@ A practical collection of 28 DevOps labs covering the software delivery lifecycl
 ## Connect With Me
 
 - GitHub: [YosraMamdouh](https://github.com/YosraMamdouh)
-- LinkedIn: [LinkedIn Profile](YOUR_LINKEDIN_URL)
+- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/yosra-mamdouh-65b73431b)
 
 ---
 
