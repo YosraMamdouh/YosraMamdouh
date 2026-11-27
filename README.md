@@ -20,23 +20,44 @@ I continuously work on improving my technical skills through hands-on projects, 
 - Experienced in working with Linux, Docker, Kubernetes, CI/CD, and automation tools.
 - Interested in collaboration, continuous learning, and professional growth.
 
+
 ## Technical Skills
 
-### Programming and Data Science
-- Python
+### Artificial Intelligence & Machine Learning
 - Machine Learning
-- Data Analysis
+- Deep Learning
+- Natural Language Processing (NLP)
+- Transformers
+- Retrieval-Augmented Generation (RAG)
+- Large Language Models (LLMs)
+- Model Training and Evaluation
 
-### DevOps and Infrastructure
+### AI Tools & Frameworks
+- LangChain
+- n8n
+- Hugging Face
+- Scikit-learn
+- TensorFlow
+- PyTorch
+
+### Data Science
+- Python
+- Pandas
+- NumPy
+- Data Analysis
+- Data Visualization
+
+### DevOps & MLOps
 - Linux
 - Git and GitHub
-- Docker and Docker Compose
+- Docker
 - Kubernetes
 - Jenkins
 - Argo CD
 - Ansible
 - Terraform
 - Trivy
+
 
 ## Featured Project
 
